@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Acres Farm - Fresh from the Field</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🌾 Green Acres Farm</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Green Acres Farm</h1>
+            <p>Fresh, organic produce straight from our field to your table</p>
+            <button class="btn btn-primary" onclick="scrollTo('products')">Shop Now</button>
+        </div>
+        <div class="farm-scene">
+            <div class="sun"></div>
+            <div class="cloud"></div>
+            <div class="cloud"></div>
+            <div class="field"></div>
+            <div class="scarecrow"></div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <h2>Our Fresh Produce</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-emoji">🍅</div>
+                <h3>Tomatoes</h3>
+                <p>Juicy, ripe, and bursting with flavor</p>
+                <span class="price">$4.99/lb</span>
+                <button class="btn btn-small" onclick="addToCart('Tomatoes')">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-emoji">🥕</div>
+                <h3>Carrots</h3>
+                <p>Crispy and naturally sweet orange veggies</p>
+                <span class="price">$2.49/lb</span>
+                <button class="btn btn-small" onclick="addToCart('Carrots')">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-emoji">🥬</div>
+                <h3>Lettuce</h3>
+                <p>Fresh, crisp greens perfect for salads</p>
+                <span class="price">$3.99/bunch</span>
+                <button class="btn btn-small" onclick="addToCart('Lettuce')">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-emoji">🌽</div>
+                <h3>Corn</h3>
+                <p>Sweet and tender corn on the cob</p>
+                <span class="price">$1.99/ear</span>
+                <button class="btn btn-small" onclick="addToCart('Corn')">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-emoji">🥒</div>
+                <h3>Cucumbers</h3>
+                <p>Cool, refreshing, and perfect for pickling</p>
+                <span class="price">$2.99/lb</span>
+                <button class="btn btn-small" onclick="addToCart('Cucumbers')">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-emoji">🧅</div>
+                <h3>Onions</h3>
+                <p>Golden onions with a sweet kick</p>
+                <span class="price">$1.49/lb</span>
+                <button class="btn btn-small" onclick="addToCart('Onions')">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Our Farm</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Growing with Passion Since 1985</h3>
+                <p>Green Acres Farm has been a family-owned operation for nearly 40 years. We believe in sustainable farming practices, zero pesticides, and treating our land with respect.</p>
+                <p>Every vegetable that leaves our farm is grown with love and care, ensuring the highest quality produce for our community.</p>
+                <div class="features">
+                    <div class="feature">
+                        <span class="icon">♻️</span>
+                        <h4>100% Organic</h4>
+                    </div>
+                    <div class="feature">
+                        <span class="icon">🌱</span>
+                        <h4>Sustainable</h4>
+                    </div>
+                    <div class="feature">
+                        <span class="icon">❤️</span>
+                        <h4>Family-Owned</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <div class="farmer">👨‍🌾</div>
+                <p style="text-align: center; color: #666;">Our proud farmer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Get in Touch</h2>
+        <div class="contact-container">
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+            <div class="contact-info">
+                <div class="info-item">
+                    <span class="info-icon">📍</span>
+                    <div>
+                        <h4>Location</h4>
+                        <p>123 Farm Lane, Countryside, CO 80001</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">📞</span>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>(555) 123-4567</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">📧</span>
+                    <div>
+                        <h4>Email</h4>
+                        <p>hello@greenacresfarm.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">⏰</span>
+                    <div>
+                        <h4>Hours</h4>
+                        <p>Mon-Sat: 8am-6pm<br>Sun: 10am-4pm</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Green Acres Farm. Grown with love. 🌾</p>
+    </footer>
+
+    <!-- Cart Notification -->
+    <div id="cart-notification" class="cart-notification">
+        <span id="notification-text"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
